@@ -2,6 +2,9 @@
 
 A small React app for collecting your favorite movies and TV shows, built around React hooks.
 
+- **Live:** https://react-hook-checkpoint-theta.vercel.app
+- **Source:** https://github.com/Common-or/react-hook-checkpoint
+
 ## Run
 
 ```bash
