@@ -1,24 +1,14 @@
 import MovieCard from './MovieCard'
 
-export default function MovieList({ movies, onDelete, hasFilters }) {
+export default function MovieList({ movies }) {
   if (movies.length === 0) {
-    return (
-      <div className="empty-state" role="status">
-        <p className="empty-icon">🎬</p>
-        <h3>{hasFilters ? 'No matching titles' : 'Your collection is empty'}</h3>
-        <p>
-          {hasFilters
-            ? 'Try a different title or a lower minimum rating.'
-            : 'Add your first favorite movie or TV show above.'}
-        </p>
-      </div>
-    )
+    return <p>No movies match your filter.</p>
   }
 
   return (
-    <div className="movie-grid">
+    <div className="movie-list">
       {movies.map((movie) => (
-        <MovieCard key={movie.id} movie={movie} onDelete={onDelete} />
+        <MovieCard key={movie.id} movie={movie} />
       ))}
     </div>
   )

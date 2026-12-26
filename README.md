@@ -1,32 +1,27 @@
-# Reel Vault — React Hooks Movie App
+# Movie App — React Hooks Checkpoint
 
-A small React app for collecting your favorite movies and TV shows, built around React hooks.
+A simple React app to list your favorite movies and TV shows, add new ones, and filter them.
 
-- **Live:** https://react-hook-checkpoint-theta.vercel.app
-- **Source:** https://github.com/Common-or/react-hook-checkpoint
+- Live: https://react-hook-checkpoint-theta.vercel.app
+- Repository: https://github.com/Common-or/react-hook-checkpoint
 
-## Run
+## Run locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-Build for production with `npm run build`.
+## Components
 
-## Features
+- `MovieCard` — shows a movie's title, description, poster and rating.
+- `MovieList` — renders the list of movie cards.
+- `Filter` — filter by title and minimum rating.
+- `AddMovieForm` — form to add a new movie.
 
-- **MovieCard** — displays a movie's `title`, `description`, `posterURL`, and `rating`, with a fallback placeholder if a poster fails to load.
-- **MovieList** — renders the collection as a responsive grid plus an empty state.
-- **Filter** — filter by title (case-insensitive substring) and minimum rating (0–9.5+), with a Reset button.
-- **AddMovieForm** — add a new movie with all four attributes and basic validation.
-- Movies are persisted in `localStorage`, and each card can be removed.
+Each movie has: `id`, `title`, `description`, `posterURL`, `rating`.
 
 ## Hooks used
 
-| Hook | Where | Purpose |
-| --- | --- | --- |
-| `useState` | `App`, `AddMovieForm`, `MovieCard` | Movies, filter values, form fields, image load state |
-| `useMemo` | `App` | Derive the filtered movie list |
-| `useEffect` | `App` | Save movies to `localStorage` |
-| `useCallback` | `App` | Stable add / delete / reset handlers |
+- `useState` — movie list, filter values and form fields.
+- `useMemo` — filtered movie list.
